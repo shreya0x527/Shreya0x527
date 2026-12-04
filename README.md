@@ -6,7 +6,7 @@ Hi, I'm Shreya Singh
 
 💻 I'm interested in Software Development, Web development, and AI/ML.
 
-🌱 Currently learning and improving my skills in **Java, C++, Data Structures & Algorithms, Spring Boot, SQL, and NLP**.
+🌱 Currently learning and improving my skills in **Java, C++, Data Structures & algorithms, Spring Boot, SQL, and NLP**.
 
 🚀 I'm actively looking for internship opportunities where I can learn, contribute, and gain real-world development experience.
 
